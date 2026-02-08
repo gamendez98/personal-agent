@@ -1,0 +1,18 @@
+[project]
+name = "personal-agent"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.9",
+    "langchain-core>=1.2.9",
+    "langchain-ollama>=1.0.1",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.8",
+    "textual>=7.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.10.0",
+]
